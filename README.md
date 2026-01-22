@@ -3,7 +3,8 @@
 ## 插件介绍
 
 从飞书多维表格数据表中获取文本数据，并将其以 Markdown 格式进行渲染和显示。
-因为是让ai整的，不符合官方规范，没有上架
+
+因为是让ai整的，不符合官方规范，还没有上架。可以参照[这个文档](https://lark-base-team.github.io/js-sdk-docs/zh/start/release)自己装来用
 
 ### 安装和部署
 
